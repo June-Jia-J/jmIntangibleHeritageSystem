@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# IDE & OS
+.git/
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Build & Logs
+dist/
+build/
+*.log
+npm-debug.log*
+
+# Env
+.env
+.env.local
+.venv/
+__pycache__/

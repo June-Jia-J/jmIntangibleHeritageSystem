@@ -1,0 +1,6 @@
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "32601:80"
+    restart: unless-stopped

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="江门非遗文化网展示与传播江门市非物质文化遗产，涵盖传统技艺、传统音乐、传统舞蹈、传统建筑等，提供非遗名录与项目详情。">
+  <title>首页 - 江门非遗文化网</title>
+  <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="min-h-screen flex flex-col bg-gradient-to-b from-slate-50 via-white to-slate-50/80">
+  <a href="#main-content" id="skip-to-main" class="skip-link">跳过主内容</a>
+  <div id="header-mount"></div>
+  <main id="main-content" class="flex-1 page-container py-10 md:py-14" tabindex="-1">
+    <section class="mb-14 md:mb-16">
+      <div class="section-title-accent"></div>
+      <h1 class="text-2xl md:text-3xl font-bold text-[var(--color-text)] tracking-tight mb-5">江门非遗文化</h1>
+      <div id="home-overview" class="text-[var(--color-text-secondary)] leading-relaxed max-w-2xl mb-0"></div>
+    </section>
+    <section class="mb-14 md:mb-16">
+      <div class="section-title-accent"></div>
+      <h2 class="section-title">推荐非遗</h2>
+      <div id="home-recommend" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8"></div>
+    </section>
+    <section>
+      <div class="section-title-accent"></div>
+      <h2 class="section-title">最新动态</h2>
+      <div id="home-news" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5"></div>
+    </section>
+  </main>
+  <div id="footer-mount"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/components/toast.js"></script>
+  <script src="js/components/skeleton.js"></script>
+  <script src="js/components/header.js"></script>
+  <script src="js/components/footer.js"></script>
+  <script src="js/pages/home.js"></script>
+</body>
+</html>

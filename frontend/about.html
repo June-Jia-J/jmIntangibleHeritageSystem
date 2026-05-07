@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="关于江门非遗文化网，站点简介与联系方式。">
+  <title>关于我们 - 江门非遗文化网</title>
+  <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="min-h-screen flex flex-col bg-gradient-to-b from-slate-50 via-white to-slate-50/80">
+  <div id="header-mount"></div>
+  <main class="flex-1 page-container py-10 md:py-14">
+    <section class="max-w-2xl">
+      <div class="section-title-accent"></div>
+      <h1 class="text-2xl md:text-3xl font-bold text-[var(--color-text)] tracking-tight mb-6">关于我们</h1>
+      <p class="text-[var(--color-text-secondary)] leading-relaxed mb-6">
+        江门非遗文化网致力于展示与传播江门市非物质文化遗产，涵盖传统技艺、传统音乐、传统舞蹈、传统建筑等类别。本站提供非遗名录浏览、项目详情与最新动态，方便公众了解与传承侨乡文化。
+      </p>
+      <h2 class="section-title mt-10">联系我们</h2>
+      <p class="text-[var(--color-text-secondary)] leading-relaxed" id="about-contact">联系电话：0750-12345678 | 邮箱：heritage@jiangmen.gov.cn | 地址：广东省江门市</p>
+    </section>
+  </main>
+  <div id="footer-mount"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/components/header.js"></script>
+  <script src="js/components/footer.js"></script>
+  <script>
+    (function () {
+      function init() {
+        getSiteConfig().then(function (site) {
+          var name = (site && site.siteName) ? site.siteName : '江门非遗文化网';
+          var contact = (site && site.contact) ? site.contact : '联系电话：0750-12345678 | 邮箱：heritage@jiangmen.gov.cn | 地址：广东省江门市';
+          Header.render(name);
+          Footer.render(name, contact);
+          var el = document.getElementById('about-contact');
+          if (el) el.textContent = contact;
+        }).catch(function () {
+          Header.render('江门非遗文化网');
+          Footer.render('江门非遗文化网', '联系电话：0750-12345678 | 邮箱：heritage@jiangmen.gov.cn | 地址：广东省江门市');
+        });
+      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+      else init();
+    })();
+  </script>
+</body>
+</html>

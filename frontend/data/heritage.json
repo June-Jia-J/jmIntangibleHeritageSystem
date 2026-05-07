@@ -1,0 +1,149 @@
+{
+  "list": [
+    {
+      "id": "1",
+      "name": "新会陈皮炮制技艺",
+      "category": "传统技艺",
+      "summary": "新会陈皮是广东江门新会区特产，其炮制技艺历史悠久，以道地茶枝柑柑皮经晒干、陈化而成，具有理气健脾、燥湿化痰之效。",
+      "cover": "images/cover-1-xinhui-chenpi.jpg",
+      "batch": "第五批",
+      "updatedAt": "2024-01-15"
+    },
+    {
+      "id": "2",
+      "name": "白沙茅龙笔制作技艺",
+      "category": "传统技艺",
+      "summary": "白沙茅龙笔源于明代大儒陈白沙，以江门本地茅草为材，经选草、浸泡、捶打、扎笔等工序制成，笔锋苍劲，独具一格。",
+      "cover": "images/cover-2-baima-maolong.jpg",
+      "batch": "第四批",
+      "updatedAt": "2024-01-10"
+    },
+    {
+      "id": "3",
+      "name": "台山广东音乐",
+      "category": "传统音乐",
+      "summary": "台山是广东音乐的重要发祥地之一，民间乐社众多，以《步步高》《彩云追月》等名曲流传，富有岭南韵味。",
+      "cover": "images/cover-3-taishan-music.jpg",
+      "batch": "第三批",
+      "updatedAt": "2024-01-08"
+    },
+    {
+      "id": "4",
+      "name": "开平碉楼与村落",
+      "category": "传统建筑",
+      "summary": "开平碉楼与村落是华侨文化的物质载体，融汇中西建筑风格，被誉为“华侨文化的典范”，已列入世界文化遗产。",
+      "cover": "images/cover-4-kaiping-diaolou.jpg",
+      "batch": "国家级",
+      "updatedAt": "2024-01-05"
+    },
+    {
+      "id": "5",
+      "name": "荷塘纱龙",
+      "category": "传统舞蹈",
+      "summary": "荷塘纱龙是江门蓬江区荷塘镇的传统龙舞，龙身以竹篾扎架、纱绸蒙面，夜间舞动时灯火透纱，流光溢彩。",
+      "cover": "images/cover-5-hetang-shalong.jpg",
+      "batch": "第四批",
+      "updatedAt": "2024-01-01"
+    }
+  ],
+  "details": {
+    "1": {
+      "id": "1",
+      "name": "新会陈皮炮制技艺",
+      "category": "传统技艺",
+      "summary": "新会陈皮是广东江门新会区特产，其炮制技艺历史悠久，以道地茶枝柑柑皮经晒干、陈化而成。",
+      "description": "新会陈皮炮制技艺是江门市新会区世代传承的传统技艺。选用新会茶枝柑的果皮，经采摘、开皮、翻皮、晒制、陈化等工序，三年以上方可称陈皮。其药食同源，有理气健脾、燥湿化痰之效，素有“一两陈皮一两金”之说。近年来，新会积极推动陈皮产业与非遗保护相结合，使这一技艺得以活态传承。",
+      "cover": "images/cover-1-xinhui-chenpi.jpg",
+      "images": ["images/gallery-1-1.jpg", "images/gallery-1-2.jpg"],
+      "videos": [],
+      "audios": [],
+      "inheritors": "李某某、陈某某",
+      "protectionUnit": "江门市新会区文化馆",
+      "batch": "第五批",
+      "updatedAt": "2024-01-15"
+    },
+    "2": {
+      "id": "2",
+      "name": "白沙茅龙笔制作技艺",
+      "category": "传统技艺",
+      "summary": "白沙茅龙笔源于明代大儒陈白沙，以江门本地茅草为材，经多道工序制成，笔锋苍劲。",
+      "description": "白沙茅龙笔制作技艺起源于明代江门大儒陈白沙。他以圭峰山下的茅草为原料，经选草、浸泡、捶打、扎笔、修整等工序，创制出别具一格的茅龙笔。其笔锋硬挺苍劲，书写时富有金石之气。该技艺现由江门市蓬江区传承人保护与传承，并设有传习所供公众体验。",
+      "cover": "images/cover-2-baima-maolong.jpg",
+      "images": ["images/gallery-2-1.jpg"],
+      "videos": [],
+      "audios": [],
+      "inheritors": "张某某",
+      "protectionUnit": "江门市蓬江区非物质文化遗产保护中心",
+      "batch": "第四批",
+      "updatedAt": "2024-01-10"
+    },
+    "3": {
+      "id": "3",
+      "name": "台山广东音乐",
+      "category": "传统音乐",
+      "summary": "台山是广东音乐的重要发祥地，民间乐社众多，名曲流传，富有岭南韵味。",
+      "description": "台山广东音乐是流行于江门台山一带的民间器乐合奏形式，与粤剧、粤曲关系密切。代表性曲目有《步步高》《彩云追月》《雨打芭蕉》等。台山民间乐社（八音班）至今活跃，在节庆、婚丧嫁娶中仍可见其身影。保护单位定期开展传习与展演，推动广东音乐在青少年中的普及。",
+      "cover": "images/cover-3-taishan-music.jpg",
+      "images": ["images/gallery-3-1.jpg"],
+      "videos": [],
+      "audios": [],
+      "inheritors": "黄某某、伍某某",
+      "protectionUnit": "台山市文化馆",
+      "batch": "第三批",
+      "updatedAt": "2024-01-08"
+    },
+    "4": {
+      "id": "4",
+      "name": "开平碉楼与村落",
+      "category": "传统建筑",
+      "summary": "开平碉楼与村落是华侨文化的物质载体，融汇中西建筑风格，已列入世界文化遗产。",
+      "description": "开平碉楼与村落是华侨回乡建成的防御与居住建筑，融汇了中式与西式建筑元素，形成独特的侨乡风貌。2007年“开平碉楼与村落”被列入《世界遗产名录》。碉楼既有防洪防盗之用，也是华侨乡愁与家族记忆的象征。当地通过文物修缮与活态利用，使碉楼文化得以持续传承。",
+      "cover": "images/cover-4-kaiping-diaolou.jpg",
+      "images": ["images/gallery-4-1.jpg", "images/gallery-4-2.jpg", "images/gallery-4-3.jpg"],
+      "videos": [],
+      "audios": [],
+      "inheritors": "—",
+      "protectionUnit": "开平市文物局",
+      "batch": "国家级（世界文化遗产）",
+      "updatedAt": "2024-01-05"
+    },
+    "5": {
+      "id": "5",
+      "name": "荷塘纱龙",
+      "category": "传统舞蹈",
+      "summary": "荷塘纱龙是蓬江区荷塘镇的传统龙舞，龙身以竹篾扎架、纱绸蒙面，夜间舞动时灯火透纱，流光溢彩。",
+      "description": "荷塘纱龙起源于江门市蓬江区荷塘镇，龙身以竹篾扎成骨架，外蒙纱绸，内可置灯。夜间舞动时，灯光透纱而出，故称“纱龙”。舞龙动作包括穿龙、绕柱、摆阵等，多在春节、端午等节庆表演。该技艺已列入省级非遗名录，当地通过进校园、进社区活动推广纱龙文化。",
+      "cover": "images/cover-5-hetang-shalong.jpg",
+      "images": ["images/gallery-5-1.jpg"],
+      "videos": [],
+      "audios": [],
+      "inheritors": "李某某、胡某某",
+      "protectionUnit": "江门市蓬江区荷塘镇文化站",
+      "batch": "第四批",
+      "updatedAt": "2024-01-01"
+    }
+  },
+  "news": [
+    {
+      "id": "n1",
+      "title": "江门市非遗进校园活动走进多所中小学",
+      "date": "2024-02-01",
+      "summary": "近日，江门市非遗保护中心组织陈皮炮制、茅龙笔制作等传承人走进校园，开展体验课，受到师生欢迎。",
+      "link": "#"
+    },
+    {
+      "id": "n2",
+      "title": "开平碉楼春季文化周开幕",
+      "date": "2024-01-28",
+      "summary": "开平碉楼与村落春季文化周在自力村启动，将举办摄影展、民俗表演与非遗市集等活动。",
+      "link": "#"
+    },
+    {
+      "id": "n3",
+      "title": "荷塘纱龙亮相全市非遗展演",
+      "date": "2024-01-20",
+      "summary": "蓬江区荷塘纱龙队参加江门市非遗展演，夜间舞龙表演获得观众阵阵掌声。",
+      "link": "#"
+    }
+  ]
+}
